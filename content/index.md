@@ -11,8 +11,8 @@ I am a post-doc at University of Rome Tor Vergata. My research focuses on Algori
     <img src="./images/photo2.jpg" alt="Luca Pepè Sciarria (hover)" class="photo-hover" />
   </div>
   <figcaption>
-    <span>Some placeholder right now.</span>
-    <span>Some other placeholder right now.</span>
+    <span>Myself. Incognito mode: ON</span>
+    <span>Myself. Incognito mode: OFF</span>
   </figcaption>
 </figure>
 
