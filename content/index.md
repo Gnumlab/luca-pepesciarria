@@ -26,7 +26,7 @@ I am always hungry! Some time for knowledge, but most of the time for food! My p
 Cooking is like research: it makes sense if you share it with others.
 In the future I will add some of my creations here.
 
-I am also a bookworm. I love reading. My favourite genres are historical fiction and fantasy. I am a big fun of **Patrick O'Brian** novels and **Malazan** epopea, and I'm also a **Terry Pratchett** fan!\
+I am also a bookworm. I love reading. My favourite genres are historical fiction and fantasy. I am a big fun of **Patrick O'Brian** novels and **Malazan** epopea, and I'm also a **Terry Pratchett** fun!\
 I'm currently reading **Stonewielder** by Ian Esslemont.
 
 ## Links:
