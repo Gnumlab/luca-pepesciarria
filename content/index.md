@@ -22,6 +22,8 @@ I received my PhD from University of Rome Tor Vergata, where I was fortunate to 
 My interests in computer science do not stop there. I am appasionate about the actual practical impact of the theory and how it is reflected in real systems, where the Big-O notation does not tell the whole story.\
 I am a strong advocate for the `C` programming language and for low-level aspect of computer science. As a result, my research life ranges from Chernoff bounds to segmentation faults and back.
 
+I have contributed to [PSCToolKit](https://psctoolkit.github.io/), a Parallel Sparse Computation Toolkit.
+
 I am always hungry! Some time for knowledge, but most of the time for food! My personal interests includes eating and cooking. I am eager to cook new plates of food and try to experiment with spices and recipes.
 Cooking is like research: it makes sense if you share it with others.
 In the future I will add some of my creations here.
